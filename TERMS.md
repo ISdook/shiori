@@ -2,7 +2,7 @@
 
 Last changed: 31 December 2026
 
-- Shiori is free for personal use.
+- Shiori is free for personal use. You may share the unchanged download for free. You may not sell Shiori, use it to make money, or share changed copies of it, unless ISdook agrees in writing.
 - Shiori comes without manga and without sources. It opens the sources you choose to add. The people who run those sites and write those sources are not connected to Shiori.
 - You are responsible for what you add and read. Only use sources and manga you have the right to use where you live, and follow each site's own terms.
 - Some manga is for adults. Shiori hides hentai and lets you hide more under Settings > Content & privacy, but no filter catches everything.
